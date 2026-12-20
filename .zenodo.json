@@ -1,0 +1,32 @@
+{
+  "title": "Cyprus vs. Greece/EU Landed Parapharmacy & Wellness Price Index (Monthly Open Dataset)",
+  "description": "Monthly aggregated, merchant-free regional landed-cost dataset comparing Cyprus domestic online stores against Greece and intra-EU e-shops shipping to Cyprus across GS1 EAN-13 matched parapharmacy, skincare, sunscreen, supplement, sports nutrition, fragrance, baby care, and salon haircare products. Canonical live dashboard and methodology: https://pricewatch.cy/en/price-index",
+  "upload_type": "dataset",
+  "access_right": "open",
+  "language": "eng",
+  "license": "cc-by-4.0",
+  "creators": [
+    {
+      "name": "Pricewatch Cyprus",
+      "affiliation": "pricewatch.cy"
+    }
+  ],
+  "keywords": [
+    "Cyprus",
+    "price index",
+    "European Union",
+    "cross-border e-commerce",
+    "landed cost",
+    "parapharmacy",
+    "supplements",
+    "consumer prices",
+    "open data"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://pricewatch.cy/en/price-index",
+      "relation": "isDerivedFrom",
+      "scheme": "url"
+    }
+  ]
+}

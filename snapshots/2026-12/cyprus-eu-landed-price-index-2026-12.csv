@@ -1,0 +1,10 @@
+month,category,matched_skus,active_stores_cy,active_stores_greu,median_cy_vs_greu_shelf_gap_pct,median_cy_vs_greu_landed_spread_1item_pct,mean_cy_vs_greu_landed_spread_1item_pct,median_cy_vs_greu_landed_spread_3item_pct,mean_cy_vs_greu_landed_spread_3item_pct,pct_cheaper_greu_after_shipping_1item,pct_cheaper_greu_after_shipping_3item,mom_landed_price_change_jevons_pct,methodology_version
+2026-12,sunscreens,270,15,8,35.3,11.1,7.2,26.8,23.7,70.7,91.5,,v1.0
+2026-12,face_skincare,691,23,8,27.2,5.1,-4.2,18.7,15.4,60.6,83.9,,v1.0
+2026-12,cleansers,285,24,8,29.8,-4.7,-9.3,16.8,14.5,40.0,83.9,,v1.0
+2026-12,vitamins_supplements,1148,23,11,26.5,0.2,-7.7,15.4,11.4,50.4,77.2,,v1.0
+2026-12,body_hair,1311,21,9,30.7,-12.9,-23.3,15.1,9.9,33.6,75.6,,v1.0
+2026-12,baby_mom,305,17,7,26.1,-21.2,-33.6,7.2,3.8,26.9,62.3,,v1.0
+2026-12,fragrances,111,3,1,0.6,-12.0,-10.5,0.0,0.5,41.4,49.5,,v1.0
+2026-12,sports_nutrition,121,13,12,3.8,-17.7,-20.5,-3.7,-6.5,24.0,40.5,,v1.0
+2026-12,all_categories_overall,4252,32,14,27.9,-3.5,-13.5,16.0,11.2,44.8,76.3,,v1.0

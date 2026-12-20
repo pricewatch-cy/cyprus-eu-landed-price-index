@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use or cite this dataset, please credit Pricewatch Cyprus and link to https://pricewatch.cy/en/price-index."
+title: "Cyprus vs. Greece/EU Landed Parapharmacy & Wellness Price Index"
+type: dataset
+authors:
+  - name: "Pricewatch Cyprus"
+    website: "https://pricewatch.cy"
+version: "1.0.0"
+date-released: "2026-12-20"
+license: CC-BY-4.0
+url: "https://pricewatch.cy/en/price-index"
+repository-code: "https://github.com/pricewatch-cy/cyprus-eu-landed-price-index"
