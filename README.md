@@ -1,6 +1,10 @@
 # Cyprus vs. Greece/EU Landed Parapharmacy & Wellness Price Index
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25443047.svg)](https://doi.org/10.5281/zenodo.25443047)
+
 **Canonical live index & methodology:** [https://pricewatch.cy/en/price-index](https://pricewatch.cy/en/price-index) (also available in [Ελληνικά](https://pricewatch.cy/el/price-index) and [Русский](https://pricewatch.cy/ru/price-index)).
+
+**Mirrors & Archival:** [Zenodo (Concept DOI `10.5281/zenodo.25443047`)](https://doi.org/10.5281/zenodo.25443047) · [Kaggle Dataset](https://www.kaggle.com/datasets/pricewatchcy/cyprus-vs-greeceeu-landed-price-index)
 
 This repository publishes monthly, neutral, **cohort-level** open-data snapshots produced by **Pricewatch (`pricewatch.cy`)**, measuring EUR landed-cost differences between Cyprus domestic online stores and Greece / intra-EU retailers shipping to Cyprus.
 

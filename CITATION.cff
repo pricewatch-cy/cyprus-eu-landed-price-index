@@ -6,6 +6,7 @@ authors:
   - name: "Pricewatch Cyprus"
     website: "https://pricewatch.cy"
 version: "1.0.0"
+doi: "10.5281/zenodo.25443047"
 date-released: "2026-12-20"
 license: CC-BY-4.0
 url: "https://pricewatch.cy/en/price-index"
